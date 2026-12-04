@@ -1,3 +1,11 @@
+## v0.25.2
+
+## What's Changed
+* update go version to 1.27.3 and deps by @robmonte in https://github.com/hashicorp/vault-plugin-auth-azure/pull/282
+
+
+**Full Changelog**: https://github.com/hashicorp/vault-plugin-auth-azure/compare/v0.25.1...v0.25.2
+
 ## Unreleased
 
 ## v0.24.0
